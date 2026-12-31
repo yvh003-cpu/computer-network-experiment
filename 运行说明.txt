@@ -1,5 +1,7 @@
 ﻿Windows SIP 语音客户端
 
+解压BSipPhone-Windows-x64-v1.0.0.zip
+
 双击 BSipPhone.exe 运行。填写本机实际 IPv4、SIP 端口和偶数 RTP 基端口，点击“启动”。
 在对方地址栏填入对方的 SIP URI，例如 sip:user@对方IPv4:5060，再点击“拨号”。
 来电时点击“接听”，结束时点击“挂断 / 拒接”。正常运行使用 Windows 默认麦克风和扬声器。
